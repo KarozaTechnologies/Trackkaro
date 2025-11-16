@@ -38,3 +38,4 @@ A comprehensive school bus tracking and management system built with React, Fire
 
 MIT
 <!-- Commit: Initial project setup and configuration - 2025-11-16 16:27:00 -->
+<!-- Commit: Add Firebase configuration and authentication - 2025-11-16 11:20:00 -->
