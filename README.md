@@ -1,0 +1,40 @@
+# TrackDash - School Bus Tracking System
+
+A comprehensive school bus tracking and management system built with React, Firebase, and Google Maps.
+
+## Features
+
+- 🚌 Real-time bus tracking
+- 👨‍✈️ Driver management
+- 👨‍🎓 Student management
+- 📍 Live location updates
+- ⏱️ ETA calculations
+- 🗺️ Route planning
+- 🔔 Admin notifications
+- 🔐 Secure authentication
+
+## Tech Stack
+
+- React + Vite
+- Firebase (Auth, Firestore, Functions)
+- Google Maps API
+- TypeScript
+- TailwindCSS (if applicable)
+
+## Getting Started
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Configure Firebase credentials
+4. Run development server: `npm run dev`
+
+## Project Structure
+
+- `/src` - Main application code
+- `/functions` - Firebase cloud functions
+- `/scripts` - Utility scripts
+
+## License
+
+MIT
+<!-- Commit: Initial project setup and configuration - 2025-11-16 16:27:00 -->
