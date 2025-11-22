@@ -46,3 +46,4 @@ MIT
 <!-- Commit: Add live tracking functionality - 2025-11-21 11:01:00 -->
 <!-- Commit: Create admin notifications panel - 2025-11-21 21:49:00 -->
 <!-- Commit: Implement route setting features - 2025-11-22 20:03:00 -->
+<!-- Commit: Add settings page and user preferences - 2025-11-22 17:19:00 -->
