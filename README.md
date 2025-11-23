@@ -49,3 +49,4 @@ MIT
 <!-- Commit: Add settings page and user preferences - 2025-11-22 17:19:00 -->
 <!-- Commit: Enhance UI with improved styling - 2025-11-22 18:44:00 -->
 <!-- Commit: Add real-time location updates - 2025-11-23 10:07:00 -->
+<!-- Commit: Implement ETA calculation utilities - 2025-11-23 21:45:00 -->
