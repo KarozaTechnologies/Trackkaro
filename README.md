@@ -51,3 +51,4 @@ MIT
 <!-- Commit: Add real-time location updates - 2025-11-23 10:07:00 -->
 <!-- Commit: Implement ETA calculation utilities - 2025-11-23 21:45:00 -->
 <!-- Commit: Create protected route components - 2025-11-23 12:19:00 -->
+<!-- Commit: Add sidebar and topbar navigation - 2025-11-26 12:10:00 -->
