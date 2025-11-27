@@ -53,3 +53,4 @@ MIT
 <!-- Commit: Create protected route components - 2025-11-23 12:19:00 -->
 <!-- Commit: Add sidebar and topbar navigation - 2025-11-26 12:10:00 -->
 <!-- Commit: Implement help and support page - 2025-11-26 17:55:00 -->
+<!-- Commit: Add Firebase functions for backend - 2025-11-27 11:56:00 -->
