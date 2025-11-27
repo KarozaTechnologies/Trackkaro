@@ -55,3 +55,4 @@ MIT
 <!-- Commit: Implement help and support page - 2025-11-26 17:55:00 -->
 <!-- Commit: Add Firebase functions for backend - 2025-11-27 11:56:00 -->
 <!-- Commit: Create database seeding scripts - 2025-11-27 19:38:00 -->
+<!-- Commit: Implement distance calculation utilities - 2025-11-27 14:06:00 -->
